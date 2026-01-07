@@ -1,2 +1,2 @@
-# project-2-idk-which-one
+# project-2-basic unit converter
 autonating my life with python
